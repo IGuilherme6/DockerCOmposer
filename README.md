@@ -1,7 +1,7 @@
 # Como rodar
 docker compose up -d
 
-#rode no cmd para adicionar novas pessoas
+# rode no cmd para adicionar novas pessoas
 # Maria Santos
 curl -X POST http://localhost:5000/pessoas -H "Content-Type: application/json" -d "{\"nome\": \"Maria Santos\", \"email\": \"maria@email.com\"}"
 
